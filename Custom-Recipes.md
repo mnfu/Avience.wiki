@@ -1,5 +1,3 @@
-# Custom Recipes
-
 **Bone Blocks** - added as an alternative QOL recipe to create bone blocks, without having to craft bonemeal **[SHAPELESS]**
 
 ![image](https://user-images.githubusercontent.com/95727104/217101913-0bfe9d0c-994c-41fb-beed-995920b4cb25.png)
