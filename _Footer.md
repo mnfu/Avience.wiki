@@ -1,1 +1,0 @@
-[Home Page](https://github.com/mnfu/AvienceDocs/wiki)
