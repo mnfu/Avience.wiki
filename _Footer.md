@@ -1,1 +1,1 @@
-[Return Home](https://github.com/mnfu/AvienceDocs/wiki)
+[Home Page](https://github.com/mnfu/AvienceDocs/wiki)
