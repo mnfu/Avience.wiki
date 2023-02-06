@@ -2,4 +2,6 @@
 
 **This place is not anywhere near done, but at some point it will be.**
 
-Pages so far:
+Quick Links:
+
+[Custom Recipes](https://github.com/mnfu/AvienceDocs/wiki/Custom-Recipes)
