@@ -1,1 +1,1 @@
-[Home Page](https://github.com/mnfu/AvienceDocs/wiki)
+[Home](https://github.com/mnfu/AvienceDocs/wiki) | [Avience Dynmap](http://map.avience.co.uk:8123) | [Avience Discord](https://discord.gg/3HKdGvNaqR) | [Avience Blue Subscription](https://discord.com/channels/216964456452849664/role-subscriptions) | [Network Store](https://jaystechvault.craftingstore.net/category/234313)
