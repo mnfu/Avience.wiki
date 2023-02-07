@@ -1,4 +1,4 @@
-## ✅ = TRUE, ❌ = FALSE, ⭐ = CHANGED FROM DEFAULT
+### ✅ = True, ❌ = False, ⭐ = Changed from default
 As of 2/6/2023
 * announceAdvancements: ✅ 
 * blockExplosionDecay: ✅
