@@ -28,7 +28,7 @@ Reactive: (Runs when server is struggling)
 **Stacks mobs together to reduce entity performance impact**
 
 Configuration on Avience:
-* **Blacklist** (Mobs not stacked) : Villagers, Pigs, Chickens, Raiders, Bosses, Mules, Donkeys, Horses, Shulkers, Wolves, Cats, Parrots, Foxes, Bees, Striders, Goats, Pandas, Turtles, Magma Cubes, Slimes, Guardians, Drowneds, Endermen, Snowmen, & Piglins
+* **Blacklist** (Mobs not stacked) : Villagers, Pigs, Chickens, Raiders, Bosses, Mules, Donkeys, Horses, Shulkers, Wolves, Cats, Parrots, Foxes, Bees, Striders, Goats, Pandas, Turtles, Magma Cubes, Slimes, Guardians, Drowneds, Endermen, Snowmen, Allays, & Piglins
 * **Blacklist** (Reasons not stacked) : Shoulder Entity
 * **Saves mob traits when stacked**
 * **Max stack size** : 1000
