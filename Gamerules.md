@@ -1,5 +1,7 @@
 ### ✅ = True, ❌ = False, ⭐ = Changed from default
-As of 2/6/2023
+Some gamerules may vary dimension to dimension, but overall they should match this list.
+
+The list as of 3/5/2023, 
 * announceAdvancements: ✅ 
 * blockExplosionDecay: ✅
 * commandBlockOutput:  ✅
@@ -9,7 +11,7 @@ As of 2/6/2023
 * doEntityDrops:  ✅
 * doFireTick: ❌ ⭐ (Default: True)
 * doImmediateRespawn: ❌
-* doInsomnia: ❌ ⭐ (Default: True, NerfPhantoms handles phantoms, however we are still not entirely sure if it works.)
+* doInsomnia: ❌ ⭐ (Default: True, [NerfPhantoms](https://www.spigotmc.org/resources/nerfphantoms.59218/) handles phantoms, however we are still not entirely sure if it works.)
 * doLimitedCrafting: ❌
 * doMobLoot: ✅
 * doMobSpawning: ✅
@@ -30,7 +32,7 @@ As of 2/6/2023
 * maxCommandChainLength: 65536
 * maxEntityCramming: 24
 * mobExplosionDropDecay: ✅
-* mobGriefing: ✅ ⭐ - A separate plugin disables certain mobs from griefing (i.e. creepers, etc.)
+* mobGriefing: ✅ ⭐ - A [plugin](https://dev.bukkit.org/projects/no-mob-griefing) disables certain mobs from griefing (i.e. creepers)
 * naturalRegeneration: ✅
 * playersSleepingPercentage: 5 ⭐ (Default: 100)
 * randomTickSpeed: 3
@@ -39,7 +41,7 @@ As of 2/6/2023
 * showDeathMessages: ✅
 * snowAccumulationHeight: 1
 * spawnRadius: 0 ⭐ (Default: 10)
-* spectatorsGenerateChunks: ✅ ⭐ - A separate plugin prevents spectator users from generating chunks too fast to prevent server lag
+* spectatorsGenerateChunks: ✅ ⭐ - A [plugin](https://www.spigotmc.org/resources/minimalist-no-spectator-speeding-after-chunk-gen.75285/) prevents spectators from generating chunks too fast
 * tntExplosionDropDecay: ❌
 * universalAnger: ❌
 * waterSourceConversion: ✅ 
