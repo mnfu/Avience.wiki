@@ -12,6 +12,4 @@
 * **/clan enemy** [add/remove] <enemy-owner> - Will add/remove an enemy clan depending on your input
 * **/clan pvp** - Toggles the friendly fire status of your clan
 
-### Avience uses "ClansLite" to allow players to create clans 
-
-[Plugin Link](https://www.spigotmc.org/resources/clanslite-1-19-support.97163/)
+### Avience uses [ClansLite](https://www.spigotmc.org/resources/clanslite-1-19-support.97163/) to allow players to create clans 
