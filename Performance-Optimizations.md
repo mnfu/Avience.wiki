@@ -1,15 +1,15 @@
-## ViewDistanceTweaks -> [Plugin Link](https://www.spigotmc.org/resources/view-distance-tweaks-1-14-1-19.75164/)
+## [ViewDistanceTweaks](https://www.spigotmc.org/resources/view-distance-tweaks-1-14-1-19.75164/)
 **Adjusts the server's simulation & view distance based on MSPT** 
 
 Configuration on Avience: (world : minSimulationDistance -> maxSimulationDistance | minViewDistance -> maxViewDistance)
 * world : 4 -> 10 | 8 -> 24
 * world_nether : 4 -> 6 | 4 -> 16
 * world_the_end : 4 -> 6 | 4 -> 16
-## ccNoSpecSpeeding -> [Plugin Link](https://www.spigotmc.org/resources/minimalist-no-spectator-speeding-after-chunk-gen.75285/)
+## [ccNoSpecSpeeding](https://www.spigotmc.org/resources/minimalist-no-spectator-speeding-after-chunk-gen.75285/)
 **Limits the speed of players in spectator mode if they are generating chunks**
 
 No configuration available
-## FarmControl -> [Plugin Link](https://www.spigotmc.org/resources/farmcontrol-1-15-1-19.86923/)
+## [FarmControl](https://www.spigotmc.org/resources/farmcontrol-1-15-1-19.86923/)
 **Nerfs "farms" & mobs in general**
 
 Configuration on Avience: (excludes tamed mobs, named mobs, breeding mobs, leashed mobs, and pillager patrol leaders)
@@ -24,7 +24,7 @@ Proactive: (Always being ran)
 Reactive: (Runs when server is struggling)
 * **hard-nerf-animal-farms** | animals : 15, 5, remove-awareness & disable-collisions
 * **hard-nerf-mob-farms** | monsters : 15, 5, remove-awareness
-## StackMob -> [Plugin Link](https://www.spigotmc.org/resources/stackmob-enhance-your-servers-performance-without-the-sacrifice.29999/)
+## [StackMob](https://www.spigotmc.org/resources/stackmob-enhance-your-servers-performance-without-the-sacrifice.29999/)
 **Stacks mobs together to reduce entity performance impact**
 
 Configuration on Avience:
