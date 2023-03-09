@@ -5,7 +5,7 @@ Configuration on Avience: (world : minSimulationDistance -> maxSimulationDistanc
 * world : 4 -> 10 | 8 -> 24
 * world_nether : 4 -> 6 | 4 -> 16
 * world_the_end : 4 -> 6 | 4 -> 16
-## [ccNoSpecSpeeding](https://www.spigotmc.org/resources/minimalist-no-spectator-speeding-after-chunk-gen.75285/)
+## [NoSpecSpeeding](https://www.spigotmc.org/resources/minimalist-no-spectator-speeding-after-chunk-gen.75285/)
 **Limits the speed of players in spectator mode if they are generating chunks**
 
 No configuration available
