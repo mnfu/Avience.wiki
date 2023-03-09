@@ -34,3 +34,4 @@ Configuration on Avience:
 * **Max stack size** : 1000
 * **Merge range** : 10x10x10
 * **Stack killing method** : Kills entire stack as one mob, drops loot as if it is 1000 mobs
+* **NOTE** : Some mobs have lower limits on stacking but otherwise they work the same as above
