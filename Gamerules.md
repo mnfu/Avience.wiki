@@ -44,4 +44,7 @@ The list as of 3/5/2023,
 * spectatorsGenerateChunks: ✅ ⭐ - A [plugin](https://www.spigotmc.org/resources/minimalist-no-spectator-speeding-after-chunk-gen.75285/) prevents spectators from generating chunks too fast
 * tntExplosionDropDecay: ❌
 * universalAnger: ❌
-* waterSourceConversion: ✅ 
+* waterSourceConversion: ✅
+### Coming in 1.19.4
+* commandModificationBlockLimit: 32768
+* doVinesSpread: ✅
