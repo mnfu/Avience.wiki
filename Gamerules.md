@@ -45,6 +45,6 @@ The list as of 3/5/2023,
 * tntExplosionDropDecay: ❌
 * universalAnger: ❌
 * waterSourceConversion: ✅
-### Coming in 1.19.4
+### Coming in 1.19.4 / April 18th 2023
 * commandModificationBlockLimit: 32768
 * doVinesSpread: ✅
